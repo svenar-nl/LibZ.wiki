@@ -1,6 +1,6 @@
 ![logo](https://s31.postimg.org/z2kcw020r/logo.png)
 
-#**[[Looking for help?|Getting Help]]**
+#**[[Need help?|Getting Help]]**
 
   * **[[Getting Started]]**
   * **Developer's Guide**
