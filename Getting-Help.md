@@ -22,12 +22,12 @@ Please read the posting rules down here:
 * 1. You must extended tell what your problem is.
 * 2. You must pick a good title. Be clear and keep it short.
 * 2.1. "Help! something is broken" <- Do not use that
-* 2.2. "[Help] I got a problem with ..." <- Do not use that
-* 3. Spamming is the forums in any kind is **not** allowed!
+* 2.2. "[Help] I got a problem with ..." <- Use this
+* 3. Spamming / Swearing in the forums in any kind is **not** allowed!
 
 Please use the template down here for posting in the forums:
 
-**LibZ Version**: (version)<br>
+**LibZ Version**: (Version)<br>
 **Operating System**: (Windows / Linux / Mac OS)<br>
 **Java Version**: (7 / 8 / 9)<br>
 **Description**:<br>
