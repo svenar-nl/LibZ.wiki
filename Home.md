@@ -1,4 +1,4 @@
-![logo](https://s31.postimg.org/z2kcw020r/logo.png)
+![logo](https://raw.githubusercontent.com/winspeednl/LibZ/master/Logo.png)
 
 #**[[Need help?|Getting Help]]**
 
