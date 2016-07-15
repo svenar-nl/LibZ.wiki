@@ -6,7 +6,7 @@
   * **Developer's Guide**
     * Introduction
       * [Features](http://winspeednl.co.nf/games/libz/features.php)
-      * [Community](http://winspeednl.co.nf/games/libz/forums/)
+      * [Community](http://winspeednl.co.nf/games/libz/forum/)
       * [Games build with LibZ](http://winspeednl.co.nf/games/libz/games.php)
     * API Reference
       * [[GameCore API]]
