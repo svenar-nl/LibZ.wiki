@@ -12,3 +12,5 @@
       * [[GameCore API]]
       * [[Render API]]
       * [[Entity API]]
+      * [[A* API]]
+      * [[Audio API]]
