@@ -1,11 +1,12 @@
 # Features
 * Real-time 60 FPS rendering
-* Path-finding (own A* implementation)
+* A* Path-finding
 * Top-down and Side-scroller
-* Per pixel rendering
-* Instead of sprite-sheet's we use separate images (But sprite-sheets could be used)
+* Direct drawing on canvas
+* Support for sprite sheets and separate images
 * Audio support
 * Keyboard and mouse input
-* Custom game scale
-* Draw text (Custom font possible)
+* Particles
+* Draw text
 * Map loading
+* Lighting
